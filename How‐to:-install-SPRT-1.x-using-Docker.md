@@ -26,6 +26,8 @@ Or you can re-configure `certificates` and `logs` volumes as you wish.
 
 ## Step 3. Start Docker
 
+**Note:** docker images are built for the following platforms: `linux/amd64` and `linux/arm64`
+
 Execute the following command in the folder where `docker-compose.yml` file is:
 ```bash
 $ docker-compose up -d
